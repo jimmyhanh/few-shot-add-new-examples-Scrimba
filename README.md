@@ -16,4 +16,10 @@ The Fullstack Developer Path aims to teach you everything you need to become a J
 - [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
 - [Become a Scrimba Pro member](https://scrimba.com/pricing)
 
+From:
+<img width="1367" height="501" alt="image" src="https://github.com/user-attachments/assets/ef77bfb3-cca8-4dad-b229-b3adb26be6e3" />
+
+To:
+<img width="1145" height="690" alt="image" src="https://github.com/user-attachments/assets/1a254e5a-ce89-442b-b81f-f2b439d742b7" />
+
 Happy Coding!
